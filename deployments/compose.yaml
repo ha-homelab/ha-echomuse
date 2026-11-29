@@ -3,7 +3,7 @@ name: ha-echomuse
 services:
   controller:
     # Upstream GA controller 2.27.0. Firmware uses a separate version track.
-    image: ghcr.io/wilbowes/echomuse-controller:2.27.1@sha256:10fb1e32cbc763dac75280e57d66c7124ada36b2a41e189025560ce19a84f6b3
+    image: ghcr.io/wilbowes/echomuse-controller:2.27.2@sha256:6fa85d6705a4eca3f6f88fbd8484603b43ffb025b2d51ec839d706927a8ba78e
     restart: unless-stopped
     network_mode: host
     env_file: .env
