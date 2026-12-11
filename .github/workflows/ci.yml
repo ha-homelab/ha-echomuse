@@ -16,14 +16,14 @@ concurrency:
 
 jobs:
   scope:
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/change-scope.yml@a01780fd1e8988376ca657a8890b1b43e101d07f # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/change-scope.yml@3807731e436820adb0ea705d3e5d741012d60046 # main
     with:
       force-full: false
       documentation-paths: "[\"GOVERNANCE.md\", \"README.de.md\", \"README.es.md\", \"README.fr.md\", \"README.ru.md\", \"ROADMAP.md\"]"
   python:
     if: ${{ needs.scope.outputs.run == 'true' }}
     needs: ["scope"]
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/python-ci.yml@a01780fd1e8988376ca657a8890b1b43e101d07f # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/python-ci.yml@3807731e436820adb0ea705d3e5d741012d60046 # main
     with:
       python-version: '3.11'
       install-dependencies: true
@@ -36,7 +36,7 @@ jobs:
       coverage-artifact-name: echomuse-python-coverage
 
   security:
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/security-scan.yml@a01780fd1e8988376ca657a8890b1b43e101d07f # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/security-scan.yml@3807731e436820adb0ea705d3e5d741012d60046 # main
     permissions:
       contents: read
       actions: read
