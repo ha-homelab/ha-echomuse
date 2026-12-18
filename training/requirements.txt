@@ -1,6 +1,6 @@
 numpy==2.4.6
 scipy==1.17.1
 onnxruntime==1.32.0
-onnx==1.23.2
+onnx==1.24.0
 torch==2.16.0
 soundfile==0.14.0
